@@ -1,0 +1,6 @@
+airportsdata>=20241001
+pytest>=8.3.0
+requests>=2.32.0
+avwx-engine>=1.9.5
+pygeomag>=0.9
+folium>=0.17

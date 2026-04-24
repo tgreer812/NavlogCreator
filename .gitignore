@@ -1,0 +1,24 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+
+# Test and tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local scratch/output files
+.tmp_*.html
+.tmp_*.js
+navlog_map.html
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
